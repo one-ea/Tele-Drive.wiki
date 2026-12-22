@@ -1,19 +1,22 @@
-# 开发路线图
+# Roadmap
 
-当前范围见 [README](https://github.com/one-ea/Tele-Drive/blob/main/README.md)，版本变更见 [CHANGELOG](https://github.com/one-ea/Tele-Drive/blob/main/CHANGELOG.md)。以下按风险排序，不承诺发布日期。
+This is a risk-ordered checklist, not a delivery-date commitment.
 
-## 发布前
+**Language:** English · [简体中文](路线图)
 
-- **原生组件分发**：WinFsp 与 VC++ 运行库不再随包分发，应用、安装器和便携包说明改为提醒用户自行安装；保留 WinFsp 版权与仓库链接并核实 WebView2 引导程序等第三方通知。详见[分发检查](Native-Distribution)。
-- **安装与升级**：在干净的 Windows 10/11 x64 上验证普通用户安装、首次挂载授权或取消、升级中断、重装恢复与卸载数据边界。用含未上传内容的测试仓库验证。
-- **发布渠道**：确认长期 HTTPS 地址和独立公钥核对方式；起步阶段本地包使用自签 Authenticode 测试，公开分发前升级为受信任 CA/SignPath/Artifact Signing 签名并检查 SmartScreen。源码与构建产物分别发布。
+## Distribution
 
-## 使用可靠性
+- Complete license review for dependencies included in any future binary package.
+- Obtain trusted Windows Authenticode signing before publishing executables.
+- Validate install, upgrade, rollback and uninstall on clean Windows machines.
+- Keep source, binaries, checksums and signing keys clearly separated.
 
-- 在资源管理器与 VS Code 中测试拖放、重名、取消、临时文件替换和恢复，逐次核对内容与时间戳。
-- 观察后台调度跨休眠、网络中断和多次重启后的任务状态，检查漏跑、重复提交与缓存上限。
-- 在受控账号下验证限流等待、长时间离线和访问权限变化；记录仍能恢复的内容与缺失项。
+## Reliability
 
-## 性能与体验
+- Test Explorer/editor rename, replace, cancel and recovery flows.
+- Observe scheduled sync over sleep, network interruption and repeated restart.
+- Test Telegram rate limits, account access changes and recovery with controlled accounts.
 
-以固定文件集、相同网络和冷暖缓存条件测量首次预览、随机读取、批量上传、内存和磁盘占用。公开测试方法后再给出横向比较结论。参见[验证范围](Validation)。
+## Performance
+
+Measure cold/warm preview, range reads, batch uploads, memory and disk use with a fixed dataset and documented environment. Publish comparisons only when measurements are repeatable.

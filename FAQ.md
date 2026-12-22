@@ -1,8 +1,11 @@
 # FAQ
 
+**Language:** English · [简体中文](常见问题)
+
+
 ## Can I download an installer?
 
-Not yet. Public releases currently contain source archives only. Follow [Build from source](Build-from-Source) to create local packages. Public binary distribution still needs final dependency-license review and a trusted Windows code-signing certificate.
+Not yet. Public releases currently contain source archives only. Follow [Build from source](源码构建) to create local packages. Public binary distribution still needs final dependency-license review and a trusted Windows code-signing certificate.
 
 ## Does the app need WinFsp?
 
@@ -30,4 +33,4 @@ Use [GitHub private vulnerability reporting](https://github.com/one-ea/Tele-Driv
 
 ## Where is the full technical documentation?
 
-Use the Wiki sidebar for [Development](Development), [Architecture](Architecture), [Validation](Validation), [Native distribution](Native-Distribution) and other project references.
+Use the Wiki sidebar for [Development](开发参考), [Architecture](架构), [Validation](验证范围), [Native distribution](原生依赖与分发) and other project references.

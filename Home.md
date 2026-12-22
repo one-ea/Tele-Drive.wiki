@@ -2,54 +2,42 @@
 
 A Windows desktop file space backed by a private Telegram supergroup.
 
-Tele-Drive organizes forum topics as folders, with a desktop file manager, resumable transfers, optional client-side encryption, sync and backup workflows, and optional WinFsp drive mounting. The project is built with Rust, Tauri 2 and TypeScript under GPL-3.0-only.
+Tele-Drive maps forum topics to folders and provides a desktop file manager, resumable transfers, optional client-side encryption, sync and backup workflows, and optional WinFsp drive mounting. It is built with Rust, Tauri 2 and TypeScript under GPL-3.0-only.
 
-> **Public status:** the latest source snapshot is 0.1.17. GitHub Releases currently contain source archives only; installers and executables are not published. Local self-signed builds are for testing on machines that explicitly trust the certificate.
+> **Public status:** the latest source snapshot is 0.1.17. GitHub Releases contain source archives only; there is no public installer or executable. Local self-signed builds are for testing on machines that explicitly trust the certificate.
+
+**Language:** English · [简体中文](首页)
 
 ## Choose your route
 
-| You are here to… | Start here |
+| Goal | Start here |
 | --- | --- |
-| See whether a download is available | [Release status and requirements](https://github.com/one-ea/Tele-Drive#project-status). There is no public installer yet. |
-| Build and run it locally | [Build from source](Build-from-Source), then [FAQ](FAQ) for common runtime questions. |
-| Understand what it does and where data goes | [Product scope](Product) and [Risk warnings](Risk-Warnings). |
-| Contribute code or report a problem | [Contributing](https://github.com/one-ea/Tele-Drive/blob/main/CONTRIBUTING.md), [Issues](https://github.com/one-ea/Tele-Drive/issues/new/choose) and [Security policy](https://github.com/one-ea/Tele-Drive/blob/main/SECURITY.md). |
+| Check download status and requirements | [README](https://github.com/one-ea/Tele-Drive) |
+| Build and run locally | [Build from source](源码构建) |
+| Fix missing runtimes or common issues | [FAQ](常见问题) |
+| Understand data flow and risk | [Product](产品范围) · [Risk warnings](风险提示) |
+| Explore architecture and UI design | [Architecture](架构) · [Design](界面设计) |
+| Contribute or report a problem | [Contributing](https://github.com/one-ea/Tele-Drive/blob/main/CONTRIBUTING.md) · [Issues](https://github.com/one-ea/Tele-Drive/issues/new/choose) |
+| Report a vulnerability privately | [Security policy](https://github.com/one-ea/Tele-Drive/blob/main/SECURITY.md) |
 
-## What the app does
+## Feature map
 
-| Need | Tele-Drive behavior | Read next |
+| Area | Behavior | Guide |
 | --- | --- | --- |
-| Organize Telegram files | Private forum topics map to folders in the desktop app | [Product](Product) |
-| Transfer and verify content | Resumable chunk transfers, receipts, local staging and download checks | [Architecture](Architecture) · [Validation](Validation) |
-| Keep an independent working copy | Backup, mirror, two-way sync, conflict records and snapshots | [Product](Product) · [Risk warnings](Risk-Warnings) |
-| Protect files locally | Optional client-side encryption and vault; recovery material remains the user's responsibility | [Risk warnings](Risk-Warnings) |
-| Work from Explorer | Optional WinFsp drive; writes stay local until explicitly uploaded | [FAQ](FAQ) · [Native distribution](Native-Distribution) |
+| File space | Private forum topics map to folders in the desktop app | [Product](产品范围) |
+| Transfers | Resumable chunks, receipts, local staging and download verification | [Architecture](架构) · [Validation](验证范围) |
+| Sync and recovery | Backup, mirror, two-way sync, snapshots, audit and recovery packages | [Product](产品范围) · [Risk warnings](风险提示) |
+| Encryption | Optional client-side encryption, vault and recovery material | [Risk warnings](风险提示) |
+| Drive mounting | Optional WinFsp drive; writes remain local until uploaded | [FAQ](常见问题) · [Native distribution](原生依赖与分发) |
+| Build and test | Rust, Tauri, TypeScript, native dependencies and local signing | [Build from source](源码构建) · [Development reference](开发参考) |
 
-## Project documentation
+## Documentation
 
-- **Practical:** [Build from source](Build-from-Source) · [FAQ](FAQ) · [Risk warnings](Risk-Warnings) · [Validation](Validation)
-- **Project design:** [Product](Product) · [Architecture](Architecture) · [Interface design](Design) · [Languages](I18N)
-- **Maintenance:** [Development reference](Development) · [Native distribution](Native-Distribution) · [Roadmap](Roadmap) · [References](References)
+- **How-to:** [Build from source](源码构建) · [FAQ](常见问题) · [Risk warnings](风险提示) · [Validation](验证范围)
+- **Project:** [Product](产品范围) · [Architecture](架构) · [Design](界面设计) · [Languages](多语言)
+- **Maintenance:** [Development reference](开发参考) · [Native distribution](原生依赖与分发) · [Roadmap](路线图) · [References](参考资料)
+- **简体中文:** open [首页](首页) and choose the Chinese page for each topic.
 
 ## Project links
 
-- [Source repository](https://github.com/one-ea/Tele-Drive)
-- [Releases](https://github.com/one-ea/Tele-Drive/releases)
-- [Issues and feature requests](https://github.com/one-ea/Tele-Drive/issues/new/choose)
-- [Private security reporting](https://github.com/one-ea/Tele-Drive/security/advisories/new)
-- [Security policy](https://github.com/one-ea/Tele-Drive/blob/main/SECURITY.md)
-- [Code of conduct](https://github.com/one-ea/Tele-Drive/blob/main/CODE_OF_CONDUCT.md)
-- [Changelog](https://github.com/one-ea/Tele-Drive/blob/main/CHANGELOG.md)
-
----
-
-## English
-
-Tele-Drive turns forum topics in a private Telegram supergroup into a Windows desktop file space. It combines a desktop file manager, resumable transfers, optional client-side encryption, sync and backup workflows, and optional WinFsp drive mounting. It is built with Rust, Tauri 2 and TypeScript under GPL-3.0-only.
-
-**Public status:** version 0.1.17 is available as source only. No installer or executable is published. Self-signed local builds are only for machines that explicitly trust the certificate.
-
-- **Use it:** start with the [README](https://github.com/one-ea/Tele-Drive/blob/main/README.md); review [Risk warnings](Risk-Warnings) before encryption, sync deletion or mounting.
-- **Build it:** follow [Build from source](Build-from-Source), then consult the [Development reference](Development).
-- **Understand it:** see [Product](Product), [Architecture](Architecture), [Design](Design), [I18N](I18N), [Native-Distribution](Native-Distribution), [Validation](Validation), [Roadmap](Roadmap) and [References](References).
-- **Contribute:** read [Contributing](https://github.com/one-ea/Tele-Drive/blob/main/CONTRIBUTING.md) and the [Code of Conduct](https://github.com/one-ea/Tele-Drive/blob/main/CODE_OF_CONDUCT.md).
+[Repository](https://github.com/one-ea/Tele-Drive) · [Releases](https://github.com/one-ea/Tele-Drive/releases) · [Changelog](https://github.com/one-ea/Tele-Drive/blob/main/CHANGELOG.md) · [Code of conduct](https://github.com/one-ea/Tele-Drive/blob/main/CODE_OF_CONDUCT.md)

@@ -1,5 +1,8 @@
 # Build from source
 
+**Language:** English · [简体中文](源码构建)
+
+
 This guide builds the current Windows desktop app, portable package and CLI from a source checkout. It does not download a prebuilt binary.
 
 ## Requirements
@@ -58,13 +61,13 @@ For an early local test build with self-signed Authenticode:
 .\scripts\package-release.ps1 -SigningKey .local\release-private-key.json -SelfSign
 ```
 
-Trusting the public certificate is per-user and per-machine. Other computers will not trust a self-signed build automatically. Do not publish it as a trusted release. See [Native dependencies](Native-Distribution) for the public binary distribution gate.
+Trusting the public certificate is per-user and per-machine. Other computers will not trust a self-signed build automatically. Do not publish it as a trusted release. See [Native dependencies](原生依赖与分发) for the public binary distribution gate.
 
 Artifacts are written under `release/v<version>/`. The script signs before calculating artifact hashes and the Ed25519 manifest. The private manifest key and certificate private key must remain private. The package contains no WinFsp MSI or Microsoft VC++ runtime DLLs; users install those separately where needed.
 
 ## More detailed references
 
-- [Development reference](Development): commands, desktop integration, configuration and source layout
-- [Validation](Validation): automated coverage and manual checks not run in CI
-- [Architecture](Architecture): module boundaries and design constraints
-- [Native distribution](Native-Distribution): dependency and license review
+- [Development reference](开发参考): commands, desktop integration, configuration and source layout
+- [Validation](验证范围): automated coverage and manual checks not run in CI
+- [Architecture](架构): module boundaries and design constraints
+- [Native distribution](原生依赖与分发): dependency and license review
